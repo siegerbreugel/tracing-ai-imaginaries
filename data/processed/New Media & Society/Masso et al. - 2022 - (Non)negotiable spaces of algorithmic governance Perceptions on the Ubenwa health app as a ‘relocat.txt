@@ -1,0 +1,1 @@
+participant,gender,education,professional,experience,year,practice,digital,literacy,level,experiene,ai,artificial,intelligence,trust,algorithm,diagnosis,participant,gender,education,professional,experience,area,practice,digital,literacy,level,ai,experience,trust,algorithm,diagnosis
